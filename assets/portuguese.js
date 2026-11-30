@@ -844,6 +844,7 @@ window.I18N_PT={
 "Chairperson and CEO": "Presidente do conselho e CEO",
 "Jim Duffy": "Jim Duffy",
 "Chief Operating and Financial Officer": "Diretor de operações e diretor financeiro",
+"Chief Executive Officer": "Diretora-presidente",
 "Glen Lancaster": "Glen Lancaster",
 "VP of Operations": "Vice-presidente de operações",
 "Amanda Razz": "Amanda Razz",

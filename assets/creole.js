@@ -844,6 +844,7 @@ window.I18N_HT={
 "Chairperson and CEO": "Prezidan konsèy administrasyon ak CEO",
 "Jim Duffy": "Jim Duffy",
 "Chief Operating and Financial Officer": "Direktè operasyon ak direktè finansye",
+"Chief Executive Officer": "Direktè jeneral",
 "Glen Lancaster": "Glen Lancaster",
 "VP of Operations": "Vis prezidan operasyon",
 "Amanda Razz": "Amanda Razz",

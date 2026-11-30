@@ -2034,3 +2034,11 @@ p,li,dd,figcaption{text-wrap:pretty}
 .svc-hero .portal{box-shadow:0 30px 70px -28px rgba(20,10,10,.45)}
 @media (max-width:900px){.phero.svc-hero{padding-top:0}.svc-bg{position:relative;inset:auto;z-index:auto;height:clamp(200px,52vw,320px);margin-bottom:32px}.svc-bg::after{display:none}}
 footer .f-office{margin-top:12px}
+
+/* Leadership rows: CEO and CFO/COO, then VPs, then directors */
+#p-about .leaders{max-width:920px}
+#p-about .leaders .leader{flex-basis:calc((100% - 2 * 28px) / 3)}
+#p-about .leaders{row-gap:0;margin-bottom:-40px}
+#p-about .leaders .leader{margin-bottom:40px}
+#p-about .leaders .ld-break{flex:0 0 100%;height:0}
+@media (max-width:560px){#p-about .leaders .leader{flex-basis:calc((100% - 18px) / 2);margin-bottom:32px}#p-about .leaders{margin-bottom:-32px}}
