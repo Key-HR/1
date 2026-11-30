@@ -847,6 +847,7 @@ window.I18N_ES={
 "Chief Executive Officer": "Directora general",
 "Languages": "Idiomas",
 "Client resources": "Recursos para clientes",
+"Client Resources": "Recursos para clientes",
 "Glen Lancaster": "Glen Lancaster",
 "VP of Operations": "Vicepresidente de operaciones",
 "Amanda Razz": "Amanda Razz",

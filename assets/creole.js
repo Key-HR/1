@@ -847,6 +847,7 @@ window.I18N_HT={
 "Chief Executive Officer": "Direktè jeneral",
 "Languages": "Lang",
 "Client resources": "Resous pou kliyan",
+"Client Resources": "Resous pou kliyan",
 "Glen Lancaster": "Glen Lancaster",
 "VP of Operations": "Vis prezidan operasyon",
 "Amanda Razz": "Amanda Razz",
