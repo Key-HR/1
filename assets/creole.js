@@ -846,6 +846,7 @@ window.I18N_HT={
 "Chief Operating and Financial Officer": "Direktè operasyon ak direktè finansye",
 "Chief Executive Officer": "Direktè jeneral",
 "Languages": "Lang",
+"Client resources": "Resous pou kliyan",
 "Glen Lancaster": "Glen Lancaster",
 "VP of Operations": "Vis prezidan operasyon",
 "Amanda Razz": "Amanda Razz",

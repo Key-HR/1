@@ -846,6 +846,7 @@ window.I18N_PT={
 "Chief Operating and Financial Officer": "Diretor de operações e diretor financeiro",
 "Chief Executive Officer": "Diretora-presidente",
 "Languages": "Idiomas",
+"Client resources": "Recursos para clientes",
 "Glen Lancaster": "Glen Lancaster",
 "VP of Operations": "Vice-presidente de operações",
 "Amanda Razz": "Amanda Razz",
