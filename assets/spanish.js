@@ -845,6 +845,7 @@ window.I18N_ES={
 "Jim Duffy": "Jim Duffy",
 "Chief Operating and Financial Officer": "Director de operaciones y director financiero",
 "Chief Executive Officer": "Directora general",
+"Languages": "Idiomas",
 "Glen Lancaster": "Glen Lancaster",
 "VP of Operations": "Vicepresidente de operaciones",
 "Amanda Razz": "Amanda Razz",

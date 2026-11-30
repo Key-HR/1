@@ -359,6 +359,14 @@ var ARTICLES={"hcm-upgraded": {"type": "Article", "topic": "Business Growth", "d
     var q=(location.search.match(/[?&]lang=(es|pt|ht)\b/)||[])[1];
     if(q||(saved&&saved!=='en'&&D[saved]))setTimeout(function(){setLang(q||saved)},0)})();
   // end Spanish language toggle
+  // languages dropdown
+  (function(){var dd=document.querySelector('.lang-dd');if(!dd)return;var b=dd.querySelector('.lang-dd-btn'),m=dd.querySelector('.lang-menu');
+    function set(o){b.setAttribute('aria-expanded',o?'true':'false');m.hidden=!o;if(o){var f=m.querySelector('button');if(f&&document.activeElement===b)f.focus()}}
+    b.addEventListener('click',function(e){e.stopPropagation();set(m.hidden)});
+    m.addEventListener('click',function(e){if(e.target.closest('[data-lang-toggle]'))setTimeout(function(){set(false)},0)});
+    m.addEventListener('keydown',function(e){var it=[].slice.call(m.querySelectorAll('button')),i=it.indexOf(document.activeElement);if(e.key==='ArrowDown'){e.preventDefault();it[(i+1)%it.length].focus()}else if(e.key==='ArrowUp'){e.preventDefault();it[(i-1+it.length)%it.length].focus()}});
+    document.addEventListener('click',function(e){if(!dd.contains(e.target))set(false)});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){set(false);b.focus()}});})();
   // chat
   var fab=document.getElementById('chatFab'),chat=document.getElementById('chat'),log=document.getElementById('chatLog'),cf=document.getElementById('chatForm'),ci=document.getElementById('chatInput');
   var answers={

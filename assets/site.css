@@ -2042,3 +2042,17 @@ footer .f-office{margin-top:12px}
 #p-about .leaders .leader{margin-bottom:40px}
 #p-about .leaders .ld-break{flex:0 0 100%;height:0}
 @media (max-width:560px){#p-about .leaders .leader{flex-basis:calc((100% - 18px) / 2);margin-bottom:32px}#p-about .leaders{margin-bottom:-32px}}
+
+/* Languages dropdown in the top bar, right of the phone number */
+.util-r{display:flex;align-items:center;gap:20px;flex:none}
+.lang-dd{position:relative}
+.util .lang-dd-btn{display:inline-flex;align-items:center;gap:7px;color:var(--band-ink);font-weight:500}
+.lang-dd-btn svg{width:15px;height:15px;flex:none}
+.lang-dd-btn .chev{width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .25s}
+.lang-dd-btn[aria-expanded="true"] .chev{transform:translateY(1px) rotate(225deg)}
+.lang-menu{position:absolute;right:0;top:calc(100% + 11px);min-width:170px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -18px rgba(0,0,0,.45);padding:6px;display:grid;z-index:70}
+.lang-menu[hidden]{display:none!important}
+.util .lang-menu button{display:block;color:var(--ink);text-align:left;padding:9px 12px;border-radius:9px;font-size:var(--s-sm);width:100%}
+.util .lang-menu button:hover,.util .lang-menu button:focus-visible{background:var(--mist);color:var(--ink)}
+@media (max-width:860px){.util-r{gap:14px}.util .lang-menu button{display:block}}
+@media (max-width:480px){.lang-dd-btn .ll{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
